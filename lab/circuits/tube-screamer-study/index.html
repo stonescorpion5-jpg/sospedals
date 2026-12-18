@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A detailed TS9 study covering 808, gain, buffer, clipping, component, and LED modifications."><title>Tube Screamer Study | SOS Pedals Lab</title><link rel="icon" href="../../../assets/images/favicon.png"><link rel="stylesheet" href="../../../assets/css/styles.css"><script src="../../../assets/js/site.js" defer></script></head><body><header class="site-header"><div class="shell header-inner"><a class="brand brand-lockup" href="../../../index.html" aria-label="SOS Pedals home"><span class="brand-symbol"><img src="../../../assets/images/brand/sos-full-mark.png" alt=""></span><span class="brand-word"><strong>SOS PEDALS</strong><small>Handmade analog effects</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="../../../index.html">Home</a><a href="../../../pedals-2/index.html">Pedals</a><a class="active" href="../../index.html">Lab</a><a href="../../../about/index.html">About</a></nav></div></header><main><section class="lab-article-hero"><div class="shell"><a class="back-link" href="../../index.html">Lab index</a><p class="eyebrow">Circuits & Studies</p><h1>Tube Screamer Study</h1><p>A detailed TS9 study covering 808, gain, buffer, clipping, component, and LED modifications.</p></div></section><article class="lab-article shell"><div class="lab-article-body"><p><div><iframe src="https://www.youtube-nocookie.com/embed/sqrRNcfBNlY" loading="lazy" allowfullscreen></iframe></div></p>
+<p><div><iframe src="https://www.youtube-nocookie.com/embed/C4AUVn_U0hs" loading="lazy" allowfullscreen></iframe></div></p>
+<p><div><iframe src="https://www.youtube-nocookie.com/embed/3cFrmf1Sm3I" loading="lazy" allowfullscreen></iframe></div></p>
+<p>The Tube Screamer is the most commonly copied, cloned and modified circuit in the overdrive industry. Its initial inception was unique unto itself at the time. Since then it has become a staple of every guitarist as well as sections of the circuit being built into amps.</p>
+<h2>Mods Done to this pedal</h2>
+<p>808 mod (keeley/analogman)<br />
+Keeley baked mod<br />
+Keeley mod plus<br />
+buffer upgrade Mod (mine)<br />
+clipping mod (mine)<br />
+Led Clipping switch (mine)</p>
+<h2>808 mod</h2>
+<p>You can find this mod everywhere and it is quite simple. It is 2 resistors at the output buffer and an opamp transplant. This mod is supposed to make the sound more open but in my findings there is only a few circumstances in which this pedal may benefit from an 808mod and that is if you were to run it into a low impedance pedal like a vintage fuzz face or something similar or if you have a ts9 with anything other than a 4558 opamp variant. The ts9 came in several flavors of opamps but there were quite a few horrible stock options that yours can come with. Needless to say the 4558 variant is better than a lot of cheap opamps, But for pennies to dollars you can go with way better. The TLO72 exists in the KLON Centaur and is used in quite a few circuits and also is leaps and bounds better than the 4558 variants for 17 cents in most places. In this build I went with a OPA2604. It yields a Robust distortion that doesn’t peter out at high gain settings and creates effortless highs for around 2 dollars. This site has a very good write up on the ts808 <a href="http://www.planeteleven.net/tubescrmr/" target="_blank"><strong>mod</strong></a>.</p>
+<h2>Baked mod</h2>
+<p>This mod basically changes the threshold for the gain structure. It gives you more range.</p>
+<h2>Mod Plus</h2>
+<p>All caps that are inline with audio signal are replaced with something better (poly usually)</p>
+<h2>MOSFET mod</h2>
+<p>Not really a mod. Just something I saw in a BYOC pedal. The input buffer is replaced with a MOSFET transistor with yields a livelier sound. It is the tubiest of all transistor types. After doing this mod I decided to just go with a cleaner chip (2n5088 or even a 2n3904). The MOSFET mod is too colored (in a tubey way) for my taste and quite noisy in some circumstances. A simple JFET upgrade will do.</p>
+<h2>clipping mod</h2>
+<p>This is one of mine. silicon diodes in asymmetrical configuration. Meaning that there are 2 pointed one direction and 1 pointed the other. Silicon yields a more transparent distortion in this configuration.</p>
+<h2>LED clipping switch mod</h2>
+<p>Also one of mine. You can now switch between LEDs or Diodes. This is a similar arrangement to the rock Box Boiling Point. The LED section gives you more headroom for a less compressed sound.</p>
+<h2>MODS</h2>
+<div><img src="../../assets/images/tube-screamer-study-1-ts2.jpg" alt="Tube Screamer Study" loading="lazy"><p>my ts mods</p></div>
+<p>There is also a schematic at the bottom so you can print it out and follow along more effectively</p>
+<h2>diagram(item 1)</h2>
+<p>Changed from .02u to 1u. This cap doesn’t need to have this large of a value. There are no good or bad aspects otherwise. I put it there because I had it on hand.</p>
+<h2>diagram(item 2)</h2>
+<p>Removed 1k resistor. Not necessary. May have been put there because the original transistor has a high HF so it is quite hot</p>
+<p><em><strong>Please ignore mods 3, 4 and 5, They are for experimenting only and held no real value in the long run of the project.</strong></em></p>
+<p>///////////////////////////////////////////////</p>
+<h2>diagram(item 3)</h2>
+<p>2n7000. Mosfet upgrade from original transistor. Downfalls of this setup is that the pedal makes a horrible hiss if there is nothing plugged into it due the high insertion ratio. This can be fixed with a switched jack that shunts to ground.</p>
+<h2>diagram(item 4)</h2>
+<p>510k to 10M resistor for mosfet mod and back to 510k when I decided against using a MOSFET</p>
+<h2>diagram(item 5)</h2>
+<p>10k to 2.7k resistor for mosfet mod and back to 10k when I decided against using a MOSFET</p>
+<p>///////////////////////////////////////////////</p>
+<h2>diagram(item 6 and 15)</h2>
+<p>100n replaced cheap cap with a Wima (Wima is a brand)</p>
+<h2>diagram(item 7)</h2>
+<p>changed to 1k from 4.7k.</p>
+<h2>diagram(item 8)</h2>
+<p>changed to 220n from 47n. This in conjunction with item 8 makes it so the circuit still only clips everything above the original corner frequency set by items 7 and 8 in the circuit.</p>
+<h2>diagram(item 9)</h2>
+<p>changed from 51k to 1k. This in conjunction with items 7 and 8 create the Keeley less and more mod. I dont know the exact value but I like these values. Dead clean to absolutely dirty</p>
+<h2>diagram(item 10)</h2>
+<p>I have removed the original germanium clippers for silicon diodes in asymmetrical configuration.</p>
+<h2>diagram(item 11)</h2>
+<p>They should be ashamed for putting crap chips in these pedals. I went with a hi fidelity opa2604. Along with a high slew rate the chip also has a higher gain than most other chips. It has a real robust overdrive that doesn’t peter out at high gain setting.</p>
+<h2>diagram(item 12 and 13)</h2>
+<p>220n replaced with same Wima value. These are attached to the active tone circuit. Use good parts, get good sound.</p>
+<h2>diagram(item 16)</h2>
+<p>Changed 8k to 1k. Brighter led</p>
+<h2>diagram(item A and B)</h2>
+<p>1u replaced with same Wima value. These were originally electrolytic. Using electrolytic capacitors as isolators usually leads to noise and shunting part of the sound since electrolytic are polarized(they have a negative and positive side)</p>
+<div><img src="../../assets/images/tube-screamer-study-2-tsschem1.jpg" alt="tsSchem" loading="lazy"><p>tsSchem</p></div></div><aside class="lab-source"><span>Originally published on The Ernie</span><a href="https://theernie.com/?page_id=270">View original source</a></aside></article></main><footer class="site-footer"><div class="shell footer-inner"><div><a class="footer-brand" href="../../../index.html" aria-label="SOS Pedals home"><img src="../../../assets/images/brand/sos-full-mark.png" alt=""><span><strong>SOS PEDALS</strong><small>Handmade in Texas</small></span></a><p>Handmade effects from Stephenville, Texas.</p></div><div class="footer-links"><a href="mailto:ernie@sospedals.com">ernie@sospedals.com</a><a href="https://www.facebook.com/sospedalelectronics">Facebook</a><a href="https://www.youtube.com/user/stonescorpion5">YouTube</a></div><p class="copyright">© <span data-year>2026</span> SOS Pedals</p></div></footer></body></html>
